@@ -1,6 +1,6 @@
 <a id="english"></a>
 
-# Re9 archipelago — client 1.0.121, apworld 1.0.7
+# Re9 archipelago
 Officially supported platform
   • Windows 10 / Windows 11 (64-bit)
 
