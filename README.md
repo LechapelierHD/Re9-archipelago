@@ -39,3 +39,9 @@ Since this mod is in active development, you may encounter softlocks or minor bu
 ## 🤝 Credits & Acknowledgments
 * The **Archipelago** team for the multiworld framework.
 * Everyone helping with testing, reverse engineering, and logic verification!
+
+* * ## License & Credits
+
+This project is licensed under the **MIT License** - see the [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) file for details.
+
+*Note: Parts of this project were generated with AI assistance, then manually reviewed, analyzed, tested, and corrected by a human.*
