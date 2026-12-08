@@ -40,7 +40,6 @@ This project integrates *Resident Evil 9* into the Archipelago multiworld ecosys
 ## 🐛 Bugs, Issues & Support
 Since this mod is in active development, you may encounter softlocks, crashes, or minor bugs.
 * **Need help or found a bug?** Join our **[Discord Server](https://discord.gg)** and **open a support ticket** to send us your bug report so our team can investigate and fix the issue.
-* You can also check existing reports in the GitHub [Issues](../../issues) tab.
 * **When submitting your bug report in a ticket**, please include:
   * Your **Archipelago seed**
   * Your **YAML configuration file**
